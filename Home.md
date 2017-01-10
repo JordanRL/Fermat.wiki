@@ -7,7 +7,7 @@ Fermat is a PHP library intended to accomplish the following goals:
 Things this library is NOT intended to do:
 
 1. Be extremely performant. This library is concerned with always providing the program the desired answer wherever it is possible, regardless of how difficult that answer may be to calculate. Any calling code should keep in mind its tolerance for performance when using this library and use it accordingly. *This library will always try to give you the precision you ask for, even when that greatly slows down execution.*
-2. Work with other libraries which offer math capabilities. Everything is self-contained within this library, and if you need to use another math library or a built-in math function to accomplish something, please either create a GitHub issue here so that it can be added to the library and keep in mind that this library is not necessarily designed to guarantee compatibility.
+2. Work with other libraries which offer math capabilities. Everything is self-contained within this library, and if you need to use another math library or a built-in math function to accomplish something, please create a GitHub issue here so that it can be added to the library and keep in mind that this library is not necessarily designed to guarantee compatibility.
 
 That said, this library does offer ways for you to integrate, (the state of all objects is available for reading at all times so you can put data into other libraries or functions), and the classes are all left open for extension. The references within the library are almost all to a base abstract class or interface, making it easier for a developer to extend a class with their own code.
 
