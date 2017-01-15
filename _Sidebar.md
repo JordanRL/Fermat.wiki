@@ -5,7 +5,7 @@
 5. [Fractions](https://github.com/JordanRL/Fermat/wiki/05.-Fractions)
 6. [Coordinates](https://github.com/JordanRL/Fermat/wiki/06.-Coordinates)
 7. [Currency](https://github.com/JordanRL/Fermat/wiki/07.-Currency)
-8. [Distributions](https://github.com/JordanRL/Fermat/wiki/08.-Distributions-(Statistics))
+8. [Distributions (Statistics)](https://github.com/JordanRL/Fermat/wiki/08.-Distributions-(Statistics))
 9. [Shapes](https://github.com/JordanRL/Fermat/wiki/09.-Shapes)
 10. [Providers](https://github.com/JordanRL/Fermat/wiki/10.-Providers)
 11. [Extending and Interfaces](https://github.com/JordanRL/Fermat/wiki/11.-Extending-and-Interfaces)
