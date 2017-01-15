@@ -1,11 +1,11 @@
-1. (Introduction)[https://github.com/JordanRL/Fermat/wiki/01.-Introduction]
-2. (Getting Started)[https://github.com/JordanRL/Fermat/wiki/02.-Getting-Started]
-3. (Arithmetic)[https://github.com/JordanRL/Fermat/wiki/03.-Arithmetic]
-4. (Trigonometry)[https://github.com/JordanRL/Fermat/wiki/04.-Trigonometry]
-5. (Fractions)[https://github.com/JordanRL/Fermat/wiki/05.-Fractions]
-6. (Coordinates)[https://github.com/JordanRL/Fermat/wiki/06.-Coordinates]
-7. (Currency)[https://github.com/JordanRL/Fermat/wiki/07.-Currency]
-8. (Distributions)[https://github.com/JordanRL/Fermat/wiki/08.-Distributions-(Statistics)]
-9. (Shapes)[https://github.com/JordanRL/Fermat/wiki/09.-Shapes]
-10. (Providers)[https://github.com/JordanRL/Fermat/wiki/10.-Providers]
-11. (Extending and Interfaces)[https://github.com/JordanRL/Fermat/wiki/11.-Extending-and-Interfaces]
+1. [Introduction](https://github.com/JordanRL/Fermat/wiki/01.-Introduction)
+2. [Getting Started](https://github.com/JordanRL/Fermat/wiki/02.-Getting-Started)
+3. [Arithmetic](https://github.com/JordanRL/Fermat/wiki/03.-Arithmetic)
+4. [Trigonometry](https://github.com/JordanRL/Fermat/wiki/04.-Trigonometry)
+5. [Fractions](https://github.com/JordanRL/Fermat/wiki/05.-Fractions)
+6. [Coordinates](https://github.com/JordanRL/Fermat/wiki/06.-Coordinates)
+7. [Currency](https://github.com/JordanRL/Fermat/wiki/07.-Currency)
+8. [Distributions](https://github.com/JordanRL/Fermat/wiki/08.-Distributions-(Statistics))
+9. [Shapes](https://github.com/JordanRL/Fermat/wiki/09.-Shapes)
+10. [Providers](https://github.com/JordanRL/Fermat/wiki/10.-Providers)
+11. [Extending and Interfaces](https://github.com/JordanRL/Fermat/wiki/11.-Extending-and-Interfaces)
