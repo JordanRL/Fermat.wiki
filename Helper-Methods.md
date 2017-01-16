@@ -6,10 +6,6 @@ The following helper methods are available on any class that implements `NumberI
 
 Returns the current value as a string. **Note:** This will return the current value in whatever the current base is.
 
-### getPrecision(): int
-
-Returns the precision setting of the object.
-
 ### getBase(): int
 
 Returns the base of the current value.
